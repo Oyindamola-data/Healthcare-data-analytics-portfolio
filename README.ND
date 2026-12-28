@@ -1,0 +1,73 @@
+PROJECT OVERVIEW											
+ Project title: Smart hospital appointment report											
+Project aim: The purpose of this project is to analyze Smart hospital appointment data  											
+to understand where patient waiting times is the highest across different departments,											
+appointment types and how it influence patient satisfaction score											
+The findings will help identify what drives patient waiting time and what it cost smart hospital to improve service delivery											
+											
+PROJECT OBJECTIVES											
+to analyze  average patients waiting times											
+to analyse the average patients waiting time across different severity level and across different department 											
+to identify total number of patients admitted across different department											
+to identify attended, missed and cancelled appointments											
+to identify  total bill paid by completed patient appointments											
+to analyze appointment status across different appointment types 											
+to identify where waiting time hurts satisfaction											
+to analyze age group across differen chronic diseases											
+to analyze sum of total bill paid by insured and uninsured patients											
+
+DATA CLEANING AND PREPARATION											
+checked for duplicates in Appointment ID											
+checked for missing Patient information											
+created a new column named Age group while retaining the original Age column											
+checked for incorrect waiting time values											
+checked for incorrect department names											
+validation check column named Appointment_Emergency validation to confirm that emergency_case matches appointment type											
+validation checks were performed to confirm emergency lead time is 0days  											
+											
+DATA SET DESCRIPTION											
+patient id: unique patient identifier											
+department: hospital department											
+appointment status: outcome of patient appoinments											
+appointment types: categories of patient visits											
+severity: level seriousness of patient's medical condition 											
+waiting time: amount of time patients wait before receiving medical attention											
+patient satisfaction: level of satisfaction patient report regarding the overall expereince received											
+total bill: total amount charged to a patients for the healthcare services											
+											
+KEY PERFORMANCE INDICATOR (KPIs)											
+count of patients: count of number patient admitted into smart hospital											
+average waiting time: average waiting time											
+appointment performance: analyze the average waiting time of sucessfully completed, no show and cancelled appointments status											
+analyze the average waiting time across different appointment type											
+identify completed appointment, no show appointment, cancelled appointment percentage											
+identify scheduled, emergency, walk-in appointment percentage											
+patient severity: measures the average waiting time patients wait across level of serious medical condition											
+department performance: analyze the average waiting time across different department											
+booking days: analyze the average booking days for each appointment 											
+total bill: analyze the total bill amount generated from sucessfully completed visits											
+patient satisfaction score: identify where waiting time hurt patient satisfaction											
+											
+METHODOLOGY											
+pivot table analysis											
+trend analysis											
+percentage calculation											
+data visualisation											
+											
+FINDINGS											
+general medicine and pulmonology department record the highest waiting time											
+low severity level record the higest waiting time											
+ satisfaction scores hold near 10 up to a 30-minute wait, then fall to about 8.5 once waits pass 45 minutes. 											
+where tipping point hold 9.9 at 31minutes wait 											
+scheduled appoitment type and completed appointment status record the highest percentage of patients 											
+											
+RECOMMENDATION											
+review appointment scheduling in high demand department											
+introduce waiting time monitoring											
+improve resource allocation during peak periods											
+											
+CONCLUSION											
+the analysis provides insight into smart hospital appointment performance, 											
+ by using data driven recommendation, hospitals can improve appointment management 											
+patient satisfaction and attendance, reduce patient waiting time											
+and enhancing patient experiemce											
